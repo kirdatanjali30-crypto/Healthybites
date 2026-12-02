@@ -1,53 +1,33 @@
 import streamlit as st
 
 st.set_page_config(
-    page_title="Gharghuti & Fit Meals",
+    page_title="Healthybites",
     page_icon="🍱",
     layout="wide"
 )
 
-st.title("🍱 Gharghuti & Fit Meals")
+st.title("🍱 Welcome to Healthybites")
+
 st.subheader("Healthy Food, Homemade Taste!")
 
 st.write(
-    "Welcome to our Online Food Delivery Portal!"
+    "Your Online Food Delivery Portal"
 )
 
-menu = st.sidebar.selectbox(
-    "Select Category",
-    ["Home", "Homemade Food", "Diet Food",
-     "Fitness Food", "My Cart"]
-)
+st.header("Our Food Categories")
 
-if menu == "Home":
-    st.image(
-        "https://images.unsplash.com/photo-1546069901-ba9599a7e63c",
-        use_container_width=True
-    )
-    st.header("Welcome!")
-    st.write("Enjoy fresh, healthy and homemade food.")
+col1, col2, col3 = st.columns(3)
 
-elif menu == "Homemade Food":
-    st.header("🏠 Homemade Food")
-    st.write("1. Chapati Bhaji - ₹60")
-    st.write("2. Dal Rice - ₹70")
-    st.write("3. Homemade Thali - ₹100")
+with col1:
+    st.subheader("🏠 Homemade Food")
+    st.write("Fresh homemade meals")
 
-elif menu == "Diet Food":
-    st.header("🥗 Healthy Food")
-    st.write("1. Fresh Fruit Salad - ₹80")
-    st.write("2. Vegetable Salad - ₹70")
-    st.write("3. Healthy Breakfast - ₹90")
+with col2:
+    st.subheader("🥗 Diet Food")
+    st.write("Healthy balanced meals")
 
-elif menu == "Fitness Food":
-    st.header("💪 Fitness Food")
-    st.write("1. Sprouts Salad - ₹60")
-    st.write("2. Protein-Rich Meal - ₹120")
-    st.write("3. Healthy Meal Combo - ₹150")
+with col3:
+    st.subheader("💪 Fitness Food")
+    st.write("Nutritious fitness meals")
 
-elif menu == "My Cart":
-    st.header("🛒 My Cart")
-    st.info("Your cart is currently empty.")
-
-st.sidebar.markdown("---")
-st.sidebar.write("© 2026 Gharghuti & Fit Meals")
+st.success("Welcome to Healthybites!")

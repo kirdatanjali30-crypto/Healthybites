@@ -1,4 +1,4 @@
-import streamlit as st
+nimport streamlit as st
 
 st.set_page_config(
     page_title="Healthybites",
